@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Enrolment Form</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Student Enrolment Form</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Enrolment Form</a></li>
+      <li><a href="records.html">Student Records</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-btn">
+      🌙
+    </button>
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <main class="main-container">
+
+    <section class="form-card">
+
+      <div class="form-header">
+        <h1>New Student Enrolment</h1>
+        <p>Register new students into the system.</p>
+      </div>
+
+      <form id="studentForm">
+
+        <div class="input-group">
+          <label>Student Name</label>
+          <input
+            type="text"
+            id="studentName"
+            placeholder="Enter student name"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Student ID</label>
+          <input
+            type="text"
+            id="studentId"
+            placeholder="Enter student ID"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Email ID</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter email address"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Contact Number</label>
+          <input
+            type="text"
+            id="contact"
+            placeholder="Enter contact number"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Address</label>
+          <textarea
+            id="address"
+            placeholder="Enter address"
+            rows="4"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="register-btn">
+          Register Student
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

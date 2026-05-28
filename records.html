@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Records</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <!-- Nav Bar -->
+  <nav class="navbar">
+    <div class="logo">Student Enrolment Form</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Enrolment Form</a></li>
+      <li><a href="records.html" class="active">Student Records</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-btn">
+      🌙
+    </button>
+  </nav>
+
+  <!-- Main -->
+  <main class="records-container">
+
+    <div class="records-header">
+      <h1>Registered Students</h1>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search students..."
+      >
+    </div>
+
+    <!-- Record -->
+    <div id="studentRecords" class="records-grid"></div>
+
+  </main>
+
+  <!-- Edit  -->
+  <div class="modal" id="editModal">
+
+    <div class="modal-content">
+
+      <h2>Edit Student</h2>
+
+      <input type="hidden" id="editIndex">
+
+      <div class="input-group">
+        <label>Student Name</label>
+        <input type="text" id="editName">
+      </div>
+
+      <div class="input-group">
+        <label>Student ID</label>
+        <input type="text" id="editStudentId">
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" id="editEmail">
+      </div>
+
+      <div class="input-group">
+        <label>Contact Number</label>
+        <input type="text" id="editContact">
+      </div>
+
+      <div class="input-group">
+        <label>Address</label>
+        <textarea id="editAddress"></textarea>
+      </div>
+
+      <div class="modal-buttons">
+        <button class="save-btn" onclick="saveEdit()">
+          Save Changes
+        </button>
+
+        <button class="cancel-btn" onclick="closeEditModal()">
+          Cancel
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Delete  -->
+  <div class="modal" id="deleteModal">
+
+    <div class="modal-content small-modal">
+
+      <h2>Delete Student Record</h2>
+
+      <p class="delete-text">
+        Deletion is permanent. Are you sure you want to delete this student record?
+      </p>
+
+      <div class="modal-buttons">
+        <button class="delete-btn" id="confirmDeleteBtn">
+          Delete
+        </button>
+
+        <button class="cancel-btn" onclick="closeDeleteModal()">
+          Cancel
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="records.js"></script>
+
+</body>
+</html>
