@@ -96,7 +96,9 @@ searchInput.addEventListener("input", () => {
 
   const filtered = students.filter(student =>
     student.name.toLowerCase().includes(value) ||
-    student.studentId.includes(value)
+    student.studentId.includes(value) ||  
+    student.email.toLowerCase().includes(value) ||
+    student.contact.toLowerCase().includes(value)
   );
 
   displayStudents(filtered);
